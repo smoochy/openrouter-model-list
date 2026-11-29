@@ -34,7 +34,7 @@ flowchart TD
     ParseTable -.-> Fail
     JoinPrices -.-> Fail
 
-    style Fail fill:#f96,stroke:#333
+    style Fail fill:#f96,stroke:#3a3a3a
 ```
 
 **Caption:** End-to-end flow of the Anthropic model generation script. Any pricing problem branches to Fail, which exits non-zero without writing output.
