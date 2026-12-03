@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-29T11:25:24.319009Z",
+  "generated_at": "2026-12-03T01:30:25.620501Z",
   "schema_version": 2,
   "models": [
     {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "score": 0.9064,
-      "context_length": 1000000,
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "score": 0.8941,
+      "context_length": 256000,
       "max_output_tokens": 65536,
-      "uptime": 1.0,
-      "latency_ms": 1560,
+      "uptime": 0.9993,
+      "latency_ms": 518,
       "own_uptime": 1.0,
       "sanity_ok": true
     },
     {
-      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "score": 0.8821,
-      "context_length": 256000,
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "score": 0.8426,
+      "context_length": 1000000,
       "max_output_tokens": 65536,
-      "uptime": 0.9938,
-      "latency_ms": 662,
+      "uptime": 0.8715,
+      "latency_ms": 1338,
       "own_uptime": 1.0,
       "sanity_ok": true
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
-      "score": 0.3557,
+      "score": 0.3015,
       "context_length": 262144,
       "max_output_tokens": 32768,
       "uptime": 1.0,
-      "latency_ms": 846,
-      "own_uptime": 0.4062,
+      "latency_ms": 820,
+      "own_uptime": 0.3438,
       "sanity_ok": false
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "score": 0.2559,
+      "score": 0.2578,
       "context_length": 262144,
       "max_output_tokens": 32768,
-      "uptime": 1.0,
-      "latency_ms": 1220,
-      "own_uptime": 0.3,
-      "sanity_ok": true
+      "uptime": 0.9968,
+      "latency_ms": 1367,
+      "own_uptime": 0.3061,
+      "sanity_ok": false
     }
   ]
 }
