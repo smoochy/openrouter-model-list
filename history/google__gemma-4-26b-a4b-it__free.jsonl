@@ -32,3 +32,5 @@
 {"timestamp": "2026-12-03T01:30:30.937106Z", "success": false, "latency_ms": 1580}
 {"timestamp": "2026-12-04T03:51:03.714232Z", "success": false, "latency_ms": 1345}
 {"timestamp": "2026-12-04T03:51:09.228411Z", "success": false, "latency_ms": 1549}
+{"timestamp": "2026-12-05T11:27:36.357817Z", "success": false, "latency_ms": 1634}
+{"timestamp": "2026-12-05T11:27:41.465833Z", "success": false, "latency_ms": 2009}
