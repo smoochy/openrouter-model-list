@@ -11,7 +11,7 @@ sources:
 generated: { by: "openwiki/0.9.0", at: "2026-11-14T11:53:54.399Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-14T11:53:54.399Z
+    at: 2026-12-12T20:20:22.328Z
 ---
 
 # Profiles & Thresholds Configuration
