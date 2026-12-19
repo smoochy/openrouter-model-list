@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-18T09:05:39.955838Z",
+  "generated_at": "2026-12-19T08:51:49.716693Z",
   "schema_version": 2,
   "models": [
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
-      "score": 0.9636,
+      "score": 0.9507,
       "context_length": 1000000,
       "max_output_tokens": 65536,
-      "uptime": 1.0,
-      "latency_ms": 606,
-      "own_uptime": 1.0,
-      "sanity_ok": true
-    },
-    {
-      "id": "nvidia/nemotron-3.5-super-vl:free",
-      "score": 0.9235,
-      "context_length": 1000000,
-      "max_output_tokens": 131072,
-      "uptime": 0.9882,
-      "latency_ms": 1157,
+      "uptime": 0.9812,
+      "latency_ms": 634,
       "own_uptime": 1.0,
       "sanity_ok": true
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "score": 0.8628,
+      "score": 0.858,
       "context_length": 1000000,
       "max_output_tokens": 65536,
-      "uptime": 0.9264,
-      "latency_ms": 1550,
+      "uptime": 0.9056,
+      "latency_ms": 1422,
+      "own_uptime": 1.0,
+      "sanity_ok": true
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "score": 0.7631,
+      "context_length": 1000000,
+      "max_output_tokens": 131072,
+      "uptime": 0.7118,
+      "latency_ms": 1066,
       "own_uptime": 1.0,
       "sanity_ok": true
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "score": 0.252,
+      "score": 0.2382,
       "context_length": 262144,
       "max_output_tokens": 32768,
-      "uptime": 1.0,
-      "latency_ms": 1261,
-      "own_uptime": 0.2963,
-      "sanity_ok": true
+      "uptime": 0.9986,
+      "latency_ms": 1281,
+      "own_uptime": 0.2807,
+      "sanity_ok": false
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
-      "score": 0.1923,
+      "score": 0.1803,
       "context_length": 262144,
       "max_output_tokens": 32768,
       "uptime": 1.0,
-      "latency_ms": 1016,
-      "own_uptime": 0.2222,
-      "sanity_ok": true
+      "latency_ms": 1162,
+      "own_uptime": 0.2105,
+      "sanity_ok": false
     }
   ]
 }

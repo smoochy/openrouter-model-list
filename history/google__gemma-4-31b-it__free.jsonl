@@ -52,3 +52,6 @@
 {"timestamp": "2026-12-18T09:05:32.198292Z", "success": true, "latency_ms": 1847}
 {"timestamp": "2026-12-18T09:05:35.415696Z", "success": true, "latency_ms": 338}
 {"timestamp": "2026-12-18T09:05:39.955838Z", "success": true, "latency_ms": 1830}
+{"timestamp": "2026-12-19T08:51:40.419576Z", "success": false, "latency_ms": 1795}
+{"timestamp": "2026-12-19T08:51:44.175707Z", "success": false, "latency_ms": 1688}
+{"timestamp": "2026-12-19T08:51:49.716693Z", "success": false, "latency_ms": 1794}
