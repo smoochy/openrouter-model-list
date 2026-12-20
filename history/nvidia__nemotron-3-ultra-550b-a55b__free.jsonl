@@ -1,5 +1,3 @@
-{"timestamp": "2026-11-19T11:03:04.609984Z", "success": true, "latency_ms": 697}
-{"timestamp": "2026-11-19T11:03:09.837816Z", "success": true, "latency_ms": 521}
 {"timestamp": "2026-11-20T10:51:10.526181Z", "success": true, "latency_ms": 381}
 {"timestamp": "2026-11-20T10:51:15.588687Z", "success": true, "latency_ms": 414}
 {"timestamp": "2026-11-21T10:35:19.081152Z", "success": true, "latency_ms": 536}
@@ -34,3 +32,5 @@
 {"timestamp": "2026-12-16T14:00:26.548041Z", "success": true, "latency_ms": 300046}
 {"timestamp": "2026-12-18T09:05:35.415696Z", "success": true, "latency_ms": 735}
 {"timestamp": "2026-12-18T09:05:39.955838Z", "success": true, "latency_ms": 657}
+{"timestamp": "2026-12-20T08:57:32.779104Z", "success": false, "latency_ms": 168}
+{"timestamp": "2026-12-20T08:57:36.297969Z", "success": false, "latency_ms": 225}
