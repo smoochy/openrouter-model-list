@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22
+
+### Removed
+
+- `.github/workflows/update-anthropic-models.yml` and its `automation/update-anthropic-models` pull requests. An external publisher job now runs `scripts/generate_anthropic_models.py` hourly and pushes `anthropic-models.json` plus `history/anthropic-models.jsonl` to `main` only when the list changed; the generator, its tests and its fail-closed behaviour are unchanged. This repository no longer needs the `ANTHROPIC_API_KEY` secret. `README.md` states the hourly cadence.
+
 ## 2026-11-06
 
 ### Changed

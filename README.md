@@ -48,7 +48,7 @@ instead of relying on one.
 | ---- | -------- | --------------- |
 | [`models-mengram.json`](models-mengram.json) | [mengram](https://github.com/alibaizhanov/mengram) knowledge extraction | Structured output (`response_format`) support, ≥40k context |
 | [`models-yt-summarizer.json`](models-yt-summarizer.json) | [yt-transcript-distiller](https://github.com/smoochy/yt-transcript-distiller) — YouTube transcript summarization | ≥32k context, plain text generation (no structured output required) |
-| [`anthropic-models.json`](anthropic-models.json) | [yt-transcript-distiller](https://github.com/smoochy/yt-transcript-distiller) — Claude model selector | List of current Anthropic Claude models (fetched daily from Anthropic API) |
+| [`anthropic-models.json`](anthropic-models.json) | Claude model selectors | List of current Anthropic Claude models (fetched hourly from Anthropic API) |
 
 Each file is independently generated with its own `thresholds-*.yaml` configuration. Point your `model_list_url` at the file matching your use case.
 
@@ -177,7 +177,7 @@ Each run regenerates the model list files and the per-model probe history under
 ## Anthropic Model List
 
 `anthropic-models.json` contains the current set of Anthropic Claude models,
-fetched daily from `https://api.anthropic.com/v1/models`, each with a `pricing`
+fetched hourly from `https://api.anthropic.com/v1/models`, each with a `pricing`
 field scraped from [the Anthropic pricing page](https://platform.claude.com/docs/en/about-claude/pricing). Format:
 
 ```json
@@ -234,8 +234,7 @@ broken scrape leaves the last committed `anthropic-models.json` in place instead
 https://raw.githubusercontent.com/smoochy/openrouter-model-list/main/anthropic-models.json
 ```
 
-The [update-anthropic-models.yml](.github/workflows/update-anthropic-models.yml) workflow runs
-daily at 03:15 UTC (plus `workflow_dispatch`) and commits only when the list changes.
+An external publisher job runs the generator hourly and pushes to `main` only when the list changes. No workflow in this repository generates this file.
 
 ## Probe History
 
