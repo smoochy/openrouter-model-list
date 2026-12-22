@@ -48,7 +48,7 @@ instead of relying on one.
 | ---- | -------- | --------------- |
 | [`models-mengram.json`](models-mengram.json) | [mengram](https://github.com/alibaizhanov/mengram) knowledge extraction | Structured output (`response_format`) support, ≥40k context |
 | [`models-yt-summarizer.json`](models-yt-summarizer.json) | [yt-transcript-distiller](https://github.com/smoochy/yt-transcript-distiller) — YouTube transcript summarization | ≥32k context, plain text generation (no structured output required) |
-| [`anthropic-models.json`](anthropic-models.json) | [yt-transcript-distiller](https://github.com/smoochy/yt-transcript-distiller) — Claude model selector | List of current Anthropic Claude models (fetched hourly from Anthropic API) |
+| [`anthropic-models.json`](anthropic-models.json) | Claude model selectors | List of current Anthropic Claude models (fetched hourly from Anthropic API) |
 
 Each file is independently generated with its own `thresholds-*.yaml` configuration. Point your `model_list_url` at the file matching your use case.
 
