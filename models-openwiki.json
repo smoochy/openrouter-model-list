@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-22T09:47:23.972709Z",
+  "generated_at": "2026-12-23T09:29:45.934983Z",
   "schema_version": 2,
   "models": [
     {
-      "id": "google/gemma-4-31b-it:free",
-      "score": 0.2375,
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "score": 0.2454,
       "context_length": 262144,
       "max_output_tokens": 32768,
       "uptime": 1.0,
-      "latency_ms": 1140,
-      "own_uptime": 0.2549,
-      "sanity_ok": false
+      "latency_ms": 1216,
+      "own_uptime": 0.2647,
+      "sanity_ok": true
     },
     {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "score": 0.2208,
+      "id": "google/gemma-4-31b-it:free",
+      "score": 0.2357,
       "context_length": 262144,
       "max_output_tokens": 32768,
-      "uptime": 0.9985,
-      "latency_ms": 1010,
-      "own_uptime": 0.2353,
+      "uptime": 1.0,
+      "latency_ms": 1255,
+      "own_uptime": 0.2549,
       "sanity_ok": false
     }
   ]
