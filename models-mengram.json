@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T09:45:43.836595Z",
+  "generated_at": "2026-12-29T10:22:26.392606Z",
   "schema_version": 2,
   "models": [
     {
       "id": "google/gemma-4-31b-it:free",
-      "score": 0.2293,
+      "score": 0.2269,
       "context_length": 262144,
       "max_output_tokens": 32768,
-      "uptime": 1.0,
-      "latency_ms": 1060,
+      "uptime": 0.9955,
+      "latency_ms": 1178,
       "own_uptime": 0.2449,
       "sanity_ok": false
     }
